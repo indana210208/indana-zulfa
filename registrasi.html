@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Registrasi | QuickAbsen</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(to right, #e6f4fb, #8fbad1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: #ffffff;
+            width: 360px;
+            padding: 30px 25px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+
+        .container h2 {
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .container input {
+            width: 100%;
+            padding: 10px 15px;
+            margin: 8px 0;
+            border-radius: 25px;
+            border: 1px solid #ddd;
+            outline: none;
+        }
+
+        .container input:focus {
+            border-color: #6bb7d6;
+        }
+
+        .container button {
+            margin-top: 15px;
+            padding: 10px 30px;
+            border: none;
+            border-radius: 25px;
+            background: #6bb7d6;
+            color: #000;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .container button:hover {
+            background: #5aa6c5;
+        }
+
+        .logo {
+            position: absolute;
+            top: 20px;
+            left: 30px;
+            font-weight: bold;
+            color: #2c6f8e;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="logo">QuickAbsen</div>
+
+    <div class="container">
+        <h2>Registrasi</h2>
+        <form action="#" method="post">
+            <input type="text" name="nama" placeholder="Nama Siswa" required>
+            <input type="text" name="kelas" placeholder="Kelas" required>
+            <input type="text" name="nis" placeholder="NIS" required>
+            <input type="text" name="username" placeholder="Username" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <input type="text" name="ttl" placeholder="Tempat Tanggal Lahir" required>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</body>
+</html>
